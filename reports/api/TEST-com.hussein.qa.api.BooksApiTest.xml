@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="com.hussein.qa.api.BooksApiTest" time="5.42" tests="3" errors="0" skipped="0" failures="0">
+  <testcase name="verifyGetAllBooks" classname="com.hussein.qa.api.BooksApiTest" time="3.864" />
+  <testcase name="verifyGetBookById" classname="com.hussein.qa.api.BooksApiTest" time="0.976" />
+  <testcase name="verifyApiStatus" classname="com.hussein.qa.api.BooksApiTest" time="0.553" />
+</testsuite>

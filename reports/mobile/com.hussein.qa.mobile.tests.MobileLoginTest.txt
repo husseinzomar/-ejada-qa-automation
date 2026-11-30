@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.hussein.qa.mobile.tests.MobileLoginTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.03 s -- in com.hussein.qa.mobile.tests.MobileLoginTest

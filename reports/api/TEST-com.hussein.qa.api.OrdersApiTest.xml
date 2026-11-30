@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="com.hussein.qa.api.OrdersApiTest" time="9.987" tests="5" errors="0" skipped="0" failures="0">
+  <testcase name="verifyDeleteOrder" classname="com.hussein.qa.api.OrdersApiTest" time="3.049" />
+  <testcase name="verifyUpdateOrder" classname="com.hussein.qa.api.OrdersApiTest" time="2.513" />
+  <testcase name="verifyCreateOrder" classname="com.hussein.qa.api.OrdersApiTest" time="1.904" />
+  <testcase name="verifyClientRegistration" classname="com.hussein.qa.api.OrdersApiTest" time="0.559" />
+  <testcase name="verifyGetOrderById" classname="com.hussein.qa.api.OrdersApiTest" time="1.957" />
+</testsuite>

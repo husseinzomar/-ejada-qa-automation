@@ -1,0 +1,5 @@
+id,username,password,expectedError
+TC01,invalid_user,secret_sauce,Epic sadface: Username and password do not match any user in this service
+TC02,standard_user,invalid_password,Epic sadface: Username and password do not match any user in this service
+TC03,,secret_sauce,Epic sadface: Username is required
+TC04,standard_user,,Epic sadface: Password is required
